@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bosta-red: #C0050F;
+  --bosta-red-hover: #96040C;
+  --bosta-red-light: #FEE7E8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #FAFAFA;
+}
+
+/* Smooth scrolling for output panel */
+.output-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Typing cursor effect */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.cursor-blink::after {
+  content: '▋';
+  animation: blink 1s step-end infinite;
+  margin-left: 2px;
+  color: #C0050F;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D4D4D4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #A3A3A3; }
+
+/* Markdown output styles — used in .md-output */
+.md-output { font-size: 0.8125rem; line-height: 1.6; color: #404040; }
+.md-output h1 { color: #171717; font-size: 1.125rem; font-weight: 700; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid #E5E5E5; padding-bottom: 0.5rem; }
+.md-output h2 { color: #171717; font-size: 0.9375rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.md-output h3 { color: #262626; font-size: 0.8125rem; font-weight: 600; margin: 1rem 0 0.375rem; }
+.md-output h4 { color: #525252; font-size: 0.75rem; font-weight: 600; margin: 0.75rem 0 0.25rem; }
+.md-output p { margin: 0.5rem 0; }
+.md-output ul { padding-left: 1.25rem; margin: 0.5rem 0; list-style: disc; }
+.md-output ol { padding-left: 1.25rem; margin: 0.5rem 0; list-style: decimal; }
+.md-output li { margin: 0.25rem 0; }
+.md-output code { color: #C0050F; background: #FEE7E8; padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.8em; font-family: 'Menlo', 'Monaco', monospace; }
+.md-output pre { background: #171717; border-radius: 10px; padding: 1rem; overflow-x: auto; margin: 0.75rem 0; }
+.md-output pre code { color: #E5E5E5; background: transparent; padding: 0; font-size: 0.75rem; }
+.md-output blockquote { border-left: 3px solid #C0050F; padding-left: 1rem; margin: 0.75rem 0; color: #525252; }
+.md-output hr { border: none; border-top: 1px solid #E5E5E5; margin: 1.5rem 0; }
+.md-output table { width: 100%; border-collapse: collapse; font-size: 0.75rem; margin: 0.75rem 0; }
+.md-output th { background: #F5F5F5; text-align: left; padding: 0.5rem 0.75rem; border: 1px solid #E5E5E5; font-weight: 600; color: #262626; }
+.md-output td { padding: 0.5rem 0.75rem; border: 1px solid #E5E5E5; color: #404040; }
+.md-output strong { font-weight: 600; color: #262626; }
+.md-output a { color: #C0050F; text-decoration: none; }
+.md-output a:hover { text-decoration: underline; }
